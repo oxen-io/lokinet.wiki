@@ -78,3 +78,9 @@ Using decommissions:
 - For 8.x HF: don't trigger decomms except for simple tests (RC + maybe path builds), but perhaps
   start doing advisory tests and (non-binding) notifications.  (Would be very helpful to P2P spam
   this.)
+
+Alternative punishments to decommissioning:
+
+- Sending a SNode to the end of the reward queue is way of punishing a node only financially; it is sort of a temporary punishment.
+
+- Another system might reward nodes based on their relative performance. Nodes with a flawless reputation might earn their full reward, while those with more "dings" might only receive part of their reward.
